@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Kundan Sah</title>
+<meta name="description" content="Get in touch with Kundan Sah — Java Developer and Web Developer, open to internships and full-time software engineering opportunities.">
+<link rel="canonical" href="https://sahkundan.com.np/contact.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+<script async defer src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2749150339253205" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">
+Kundan <span>Sah</span> <span class="logo-dot"></span>
+</div>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="education.html">Education</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="certificates.html">Certificates</a></li>
+<li><a class="active" href="contact.html">Contact</a></li>
+</ul>
+<div class="nav-right">
+<button id="themeToggle" aria-label="Toggle theme">🌙</button>
+<button id="navToggle" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+</div>
+</nav>
+</header>
+
+<section class="page contact-minimal-page">
+    <div class="contact-header">
+        <h1>Let's Connect &amp; <span>Collaborate</span></h1>
+        <p class="subtitle">Reach out directly via email, social channels, or drop a quick message below.</p>
+    </div>
+
+    <div class="contact-container">
+        <!-- Left: Quick Info & Connect Cards -->
+        <div class="contact-info">
+            <div class="info-box glass-card">
+                <i class="fas fa-envelope"></i>
+                <div class="info-details">
+                    <h4>Direct Email</h4>
+                    <p class="email-line">
+                        <a href="mailto:kundansah322@gmail.com">kundansah322@gmail.com</a>
+                        <button class="copy-icon-btn" id="copyEmailBtn" onclick="copyEmailAddress()" aria-label="Copy Email" title="Copy email address">
+                            <i class="far fa-copy"></i>
+                        </button>
+                    </p>
+                </div>
+            </div>
+
+            <div class="info-box glass-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <div class="info-details">
+                    <h4>Primary Location</h4>
+                    <p>Bhubaneswar, India</p>
+                </div>
+            </div>
+
+            <div class="info-box glass-card">
+                <i class="fas fa-graduation-cap"></i>
+                <div class="info-details">
+                    <h4>Education</h4>
+                    <p>KIIT Deemed to be University (B.Tech CSE '27)</p>
+                </div>
+            </div>
+
+            <!-- Enhanced Connect With Me Section -->
+            <div class="connect-card glass-card">
+                <h4><i class="fas fa-share-alt"></i> Connect With Me</h4>
+                <div class="social-brand-pills">
+                    <a href="https://github.com/sahkundan" target="_blank" rel="noopener noreferrer" class="brand-pill github">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                        <i class="fas fa-arrow-up-right-from-square arrow"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/kundan-sah-74170b344" target="_blank" rel="noopener noreferrer" class="brand-pill linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                        <i class="fas fa-arrow-up-right-from-square arrow"></i>
+                    </a>
+                    <a href="https://www.instagram.com/kundan.sahh/" target="_blank" rel="noopener noreferrer" class="brand-pill instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                        <i class="fas fa-arrow-up-right-from-square arrow"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1CZFePq1vY/" target="_blank" rel="noopener noreferrer" class="brand-pill facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                        <i class="fas fa-arrow-up-right-from-square arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Sleek Contact Form -->
+        <form id="contactForm" class="contact-form glass-card" action="https://formspree.io/f/xdaqlaey" method="POST">
+            <h3><i class="fas fa-paper-plane"></i> Send a Message</h3>
+            
+            <div class="form-group">
+                <input type="text" id="formName" name="name" placeholder="Your Full Name" required>
+            </div>
+            
+            <div class="form-group">
+                <input type="email" id="formEmail" name="email" placeholder="Your Email Address" required>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="formSubject" name="subject" placeholder="Subject / Purpose" required>
+            </div>
+
+            <div class="form-group">
+                <textarea id="formMessage" name="message" rows="5" placeholder="Write your message here..." required maxlength="1000"></textarea>
+            </div>
+
+            <div id="formStatus" class="form-status-alert"></div>
+
+            <button class="btn submit-btn" type="submit" id="submitBtn">
+                <i class="fas fa-paper-plane"></i> <span class="btn-text">Send Message</span>
+            </button>
+        </form>
+    </div>
+</section>
+
+<footer>
+<div class="social">
+<a href="https://github.com/sahkundan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+<a href="https://www.linkedin.com/in/kundan-sah-74170b344" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+<a href="https://www.instagram.com/kundan.sahh/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/share/1CZFePq1vY/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+</div>
+<p>© 2026 Kundan Sah | All Rights Reserved &nbsp;|&nbsp; <a href="privacy-policy.html" style="color:var(--primary);">Privacy Policy</a></p>
+<button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>

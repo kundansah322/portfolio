@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Kundan Sah</title>
+    <meta name="description"
+        content="Explore Java, web development, enterprise systems, and AI projects built by Kundan Sah.">
+    <link rel="canonical" href="https://sahkundan.com.np/projects.html">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <script async defer src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2749150339253205" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                Kundan <span>Sah</span> <span class="logo-dot"></span>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a class="active" href="projects.html">Projects</a></li>
+                <li><a href="certificates.html">Certificates</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+                <button id="navToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <section class="page" style="position:relative;">
+        <div class="ambient-bg"></div>
+        <h1>My <span>Projects</span></h1>
+        <p class="subtitle">A showcase of software systems, web applications, and enterprise internship projects I have
+            built.</p>
+
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="web">Web Applications</button>
+            <button class="filter-btn" data-filter="ai">AI & Python</button>
+            <button class="filter-btn" data-filter="enterprise">Enterprise</button>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- Project 1: Finance Tracker -->
+            <div class="project-card" data-category="web">
+                <div class="project-img-wrapper">
+                    <span class="project-badge live"><i class="fas fa-circle" style="font-size:7px;"></i> Live
+                        App</span>
+                    <picture>
+                        <source srcset="image/finance-tracker.webp" type="image/webp">
+                        <img src="image/finance-tracker.png" alt="Finance Tracker Application" loading="lazy" decoding="async">
+                    </picture>
+                </div>
+                <div class="project-content">
+                    <h3>💰 Personal Finance Tracker</h3>
+                    <p>Full-stack web application designed for personal expense management and budget tracking. Features
+                        real-time income & expense calculations, category breakdowns, and transactional balance
+                        monitoring.</p>
+                    <div class="project-tech">
+                        <span>Node.js</span> <span>Express</span> <span>JavaScript</span> <span>HTML5/CSS3</span>
+                        <span>Render</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/kundansah322/finance-tracker" class="project-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://finance-tracker-13j6.onrender.com" class="project-btn demo" target="_blank"
+                            rel="noopener noreferrer"><i class="fas fa-globe"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: StudyPulse -->
+            <div class="project-card" data-category="web ai">
+                <div class="project-img-wrapper">
+                    <span class="project-badge live"><i class="fas fa-circle" style="font-size:7px;"></i> Live
+                        App</span>
+                    <picture>
+                        <source srcset="image/studypulse.webp" type="image/webp">
+                        <img src="image/studypulse.png" alt="StudyPulse Student Productivity Manager" loading="lazy" decoding="async">
+                    </picture>
+                </div>
+                <div class="project-content">
+                    <h3>🎓 StudyPulse - Student Task Manager</h3>
+                    <p>All-in-one student task & assignment management platform built with Python (FastAPI). Features an
+                        integrated Pomodoro focus timer, ambient focus sound generators, subject workload analytics, and
+                        real-time task filtering.</p>
+                    <div class="project-tech">
+                        <span>Python (FastAPI)</span> <span>JavaScript</span> <span>Glassmorphism</span>
+                        <span>Netlify</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/sahkundan" class="project-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://studyypulsee.netlify.app" class="project-btn demo" target="_blank"
+                            rel="noopener noreferrer"><i class="fas fa-globe"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Code Together -->
+            <div class="project-card" data-category="web">
+                <div class="project-img-wrapper">
+                    <span class="project-badge"><i class="fas fa-code"></i> Platform</span>
+                    <picture>
+                        <source srcset="image/chat.webp" type="image/webp">
+                        <img src="image/chat.jpg" alt="Code Together" loading="lazy" decoding="async">
+                    </picture>
+                </div>
+                <div class="project-content">
+                    <h3>💻 Code Together</h3>
+                    <p>Real-Time Collaborative Coding Platform. Architected a scalable, cloud-based coding environment
+                        enabling seamless multi-user editing and collaboration. Integrated WebSockets to deliver
+                        ultra-low-latency keystroke synchronization across distributed clients.</p>
+                    <div class="project-tech">
+                        <span>Cloud</span> <span>WebSockets</span> <span>JavaScript</span> <span>Node.js</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/sahkundan" class="project-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub Repository</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Automated Facial Recognition Attendance System -->
+            <div class="project-card" data-category="web ai">
+                <div class="project-img-wrapper">
+                    <span class="project-badge live"><i class="fas fa-circle" style="font-size:7px;"></i> Live
+                        App</span>
+                    <picture>
+                        <source srcset="image/bank.webp" type="image/webp">
+                        <img src="image/bank.jpg" alt="Automated Facial Recognition Attendance System" loading="lazy" decoding="async">
+                    </picture>
+                </div>
+                <div class="project-content">
+                    <h3>📷 Automated Facial Recognition Attendance System</h3>
+                    <p>Built a high-accuracy attendance-tracking application using OpenCV’s Local Binary Pattern
+                        Histograms (LBPH). Implemented real-time video capture with automated timestamp logging and
+                        relational database storage.</p>
+                    <div class="project-tech">
+                        <span>OpenCV (LBPH)</span> <span>Flask</span> <span>Python</span> <span>MySQL</span>
+                        <span>Render</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/sahkundan" class="project-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://facialattendance.onrender.com" class="project-btn demo" target="_blank"
+                            rel="noopener noreferrer"><i class="fas fa-globe"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: Interactive Personal Web Portfolio -->
+            <div class="project-card" data-category="web">
+                <div class="project-img-wrapper">
+                    <span class="project-badge live"><i class="fas fa-circle" style="font-size:7px;"></i> Live
+                        Site</span>
+                    <picture>
+                        <source srcset="image/portfolio.webp" type="image/webp">
+                        <img src="image/portfolio.jpg" alt="Interactive Personal Web Portfolio" loading="lazy" decoding="async">
+                    </picture>
+                </div>
+                <div class="project-content">
+                    <h3>🌐 Interactive Personal Web Portfolio</h3>
+                    <p>Developed a fully responsive portfolio site showcasing projects, academic milestones, and core
+                        competencies. Deployed and actively maintain the live site at sahkundan.com.np.</p>
+                    <div class="project-tech">
+                        <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/sahkundan/portfolio" class="project-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://sahkundan.com.np" class="project-btn demo" target="_blank"
+                            rel="noopener noreferrer"><i class="fas fa-globe"></i> Live Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6: NT-FMRS (Field Maintenance Record System) -->
+            <div class="project-card" data-category="enterprise web">
+                <div class="project-img-wrapper">
+                    <span class="project-badge"><i class="fas fa-building"></i> Enterprise</span>
+                    <picture>
+                        <source srcset="image/ntfmrs.webp" type="image/webp">
+                        <img src="image/ntfmrs.jpg" alt="NT-FMRS Nepal Telecom" loading="lazy" decoding="async">
+                    </picture>
+                </div>
+                <div class="project-content">
+                    <h3>🛰 NT-FMRS (Field Maintenance Record System)</h3>
+                    <p>Spearheaded development of NT-FMRS during internship at Nepal Telecom, digitizing
+                        field-operations record-keeping. Built responsive web interfaces and backend APIs, improving
+                        data retrieval speed and reliability for field teams by 35%.</p>
+                    <div class="project-tech">
+                        <span>Nepal Telecom</span> <span>Web APIs</span> <span>MySQL</span> <span>JavaScript</span>
+                    </div>
+                    <div class="project-buttons">
+                        <span style="color:var(--text-muted);font-size:14px;"><i class="fas fa-lock"></i> Enterprise
+                            Internship Project</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="social">
+            <a href="https://github.com/sahkundan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+                    class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/kundan-sah-74170b344" target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/kundan.sahh/" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1CZFePq1vY/" target="_blank" rel="noopener noreferrer"
+                aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p>© 2026 Kundan Sah | All Rights Reserved &nbsp;|&nbsp; <a href="privacy-policy.html"
+                style="color:var(--primary);">Privacy Policy</a></p>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
