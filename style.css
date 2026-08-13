@@ -454,14 +454,29 @@ body.dark .btn.outline {
     justify-content: center;
     gap: 50px;
     flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
-.about-image img {
-    width: 300px;
+.about-image {
+    width: 250px;
+    height: 250px;
     max-width: 100%;
-    border-radius: 20px;
-    box-shadow: var(--shadow-md);
-    border: 3px solid var(--border-color);
+    border-radius: 24px;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-glow);
+    border: 4px solid var(--border-hover);
+    position: relative;
+}
+
+.about-image picture,
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
 }
 
 .about-content {
@@ -836,8 +851,9 @@ body.dark .btn.outline {
    =========================================================== */
 .certificates-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 28px;
+    align-items: stretch;
 }
 
 .certificate-card {
@@ -847,6 +863,9 @@ body.dark .btn.outline {
     border: 1px solid var(--border-color);
     box-shadow: var(--shadow-sm);
     transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .certificate-card:hover {
@@ -855,11 +874,23 @@ body.dark .btn.outline {
     border-color: var(--border-hover);
 }
 
+.certificate-card a.cert-lightbox-trigger {
+    display: block;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
 .certificate-card img {
     width: 100%;
-    height: 200px;
+    height: 100%;
     object-fit: cover;
+    object-position: top center;
     transition: transform 0.4s ease;
+    display: block;
 }
 
 .certificate-card:hover img {
@@ -868,6 +899,10 @@ body.dark .btn.outline {
 
 .certificate-info {
     padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: space-between;
 }
 
 .certificate-info h3 {
@@ -884,10 +919,37 @@ body.dark .btn.outline {
     line-height: 1.5;
 }
 
-.certificate-card a.cert-lightbox-trigger {
-    display: block;
-    cursor: pointer;
-    overflow: hidden;
+.certificate-info .cert-body {
+    flex: 1;
+    margin-bottom: 16px;
+}
+
+.certificate-card .project-btn,
+.cert-lightbox-btn {
+    background: var(--primary) !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 13.5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+    text-decoration: none;
+    border: none;
+    align-self: flex-start;
+    margin-top: auto;
+    transition: var(--transition);
+}
+
+.certificate-card .project-btn:hover,
+.cert-lightbox-btn:hover {
+    background: var(--primary-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.45);
+    color: #ffffff !important;
 }
 
 /* Certificate Lightbox Modal */
@@ -1723,7 +1785,7 @@ img[loading="lazy"].loaded, img:not([loading="lazy"]) {
     opacity: 1;
 }
 
-.project-img-wrapper, .certificate-card a, .about-image {
+.project-img-wrapper, .certificate-card a.cert-lightbox-trigger, .about-image {
     background-color: rgba(37, 99, 235, 0.05);
     background-image: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0) 100%);
     background-size: 200% 100%;
@@ -1732,5 +1794,6 @@ img[loading="lazy"].loaded, img:not([loading="lazy"]) {
 body.dark .project-img-wrapper, body.dark .certificate-card a, body.dark .about-image {
     background-color: rgba(15, 23, 42, 0.4);
 }
+
 
 
