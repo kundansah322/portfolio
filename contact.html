@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,7 +16,7 @@
     <title>Contact | Kundan Sah</title>
 
     <meta name="description"
-        content="Get in touch with Kundan Sah, Java Developer and Web Developer. Let's connect and collaborate on exciting opportunities.">
+        content="Get in touch with Kundan Sah, Java Developer and Web Developer.">
 
     <meta name="theme-color" content="#0b1020">
 
@@ -74,8 +73,8 @@
         }
 
         .contact-header {
-            max-width: 760px;
-            margin: 0 auto 55px;
+            max-width: 680px;
+            margin: 0 auto 46px;
             text-align: center;
             position: relative;
             z-index: 1;
@@ -85,15 +84,15 @@
             display: inline-flex;
             align-items: center;
             gap: 9px;
-            padding: 9px 17px;
+            padding: 7px 14px;
             border: 1px solid rgba(99, 102, 241, 0.25);
             background: rgba(99, 102, 241, 0.09);
             border-radius: 30px;
             color: var(--primary);
-            font-size: 12px;
+            font-size: 11px;
             font-weight: 600;
             letter-spacing: 1px;
-            margin-bottom: 23px;
+            margin-bottom: 16px;
         }
 
         .contact-tag .status-dot {
@@ -105,11 +104,11 @@
         }
 
         .contact-header h1 {
-            font-size: clamp(34px, 5vw, 57px);
+            font-size: clamp(32px, 4.5vw, 54px);
             font-weight: 800;
-            line-height: 1.2;
-            letter-spacing: -1.8px;
-            margin-bottom: 20px;
+            line-height: 1.14;
+            letter-spacing: -1.5px;
+            margin-bottom: 13px;
         }
 
         .contact-header h1 span {
@@ -120,21 +119,22 @@
         }
 
         .contact-header .subtitle {
-            max-width: 570px;
+            max-width: 440px;
             margin: auto;
-            font-size: 15px;
-            line-height: 1.9;
+            font-size: 14px;
+            line-height: 1.7;
             opacity: 0.72;
         }
 
         /* Main layout */
 
         .contact-container {
-            max-width: 1120px;
+            width: 100%;
+            max-width: 1050px;
             margin: auto;
             display: grid;
-            grid-template-columns: 0.9fr 1.1fr;
-            gap: 30px;
+            grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+            gap: clamp(18px, 2.5vw, 26px);
             position: relative;
             z-index: 1;
             align-items: stretch;
@@ -143,17 +143,17 @@
         .contact-info {
             display: flex;
             flex-direction: column;
-            gap: 17px;
+            gap: 13px;
         }
 
-        /* Cards */
+        /* Contact cards */
 
         .contact-info .info-box,
         .contact-info .connect-card,
         .contact-form {
             background: rgba(128, 128, 128, 0.055);
             border: 1px solid rgba(128, 128, 128, 0.17);
-            border-radius: 17px;
+            border-radius: 14px;
             backdrop-filter: blur(15px);
             -webkit-backdrop-filter: blur(15px);
             transition: border-color 0.3s ease,
@@ -164,28 +164,28 @@
         .contact-info .info-box {
             display: flex;
             align-items: center;
-            gap: 18px;
-            padding: 21px 23px;
+            gap: 14px;
+            padding: 16px 18px;
         }
 
         .contact-info .info-box:hover,
         .contact-info .connect-card:hover {
-            transform: translateY(-4px);
+            transform: translateY(-3px);
             border-color: rgba(99, 102, 241, 0.5);
             box-shadow: 0 12px 35px rgba(99, 102, 241, 0.09);
         }
 
         .info-box > i {
-            width: 49px;
-            height: 49px;
+            width: 43px;
+            height: 43px;
             flex-shrink: 0;
             display: flex;
             justify-content: center;
             align-items: center;
-            border-radius: 13px;
+            border-radius: 11px;
             color: var(--primary);
             background: rgba(99, 102, 241, 0.12);
-            font-size: 19px;
+            font-size: 17px;
         }
 
         .info-details {
@@ -193,14 +193,15 @@
         }
 
         .info-details h4 {
-            font-size: 13px;
+            font-size: 11px;
             font-weight: 600;
             opacity: 0.65;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
+            letter-spacing: .35px;
         }
 
         .info-details p {
-            font-size: 13px;
+            font-size: 12px;
             font-weight: 500;
             overflow-wrap: anywhere;
         }
@@ -208,7 +209,7 @@
         .email-line {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 6px;
         }
 
         .email-line a {
@@ -228,6 +229,7 @@
             cursor: pointer;
             padding: 5px;
             font-size: 14px;
+            flex-shrink: 0;
             transition: transform 0.3s ease;
         }
 
@@ -238,13 +240,13 @@
         /* Social card */
 
         .connect-card {
-            padding: 24px;
+            padding: 18px;
         }
 
         .connect-card h4 {
-            font-size: 15px;
+            font-size: 14px;
             font-weight: 600;
-            margin-bottom: 20px;
+            margin-bottom: 13px;
         }
 
         .connect-card h4 i {
@@ -255,7 +257,7 @@
         .social-brand-pills {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 12px;
+            gap: 9px;
         }
 
         .brand-pill {
@@ -263,19 +265,19 @@
             display: flex;
             align-items: center;
             gap: 10px;
-            padding: 13px 12px;
-            border-radius: 11px;
+            padding: 11px 10px;
+            border-radius: 9px;
             border: 1px solid rgba(128, 128, 128, 0.2);
             background: rgba(128, 128, 128, 0.055);
             color: inherit;
             text-decoration: none;
-            font-size: 12px;
+            font-size: 11px;
             font-weight: 600;
             transition: all 0.3s ease;
         }
 
         .brand-pill > i:first-child {
-            font-size: 17px;
+            font-size: 15px;
         }
 
         .brand-pill .arrow {
@@ -294,10 +296,11 @@
         /* Contact form */
 
         .contact-form {
-            padding: 35px;
+            padding: clamp(21px, 3vw, 30px);
             display: flex;
             flex-direction: column;
-            gap: 19px;
+            gap: 14px;
+            border-radius: 16px;
         }
 
         .contact-form:hover {
@@ -305,9 +308,9 @@
         }
 
         .contact-form h3 {
-            font-size: 21px;
+            font-size: 19px;
             font-weight: 700;
-            margin-bottom: 5px;
+            margin-bottom: 2px;
         }
 
         .contact-form h3 i {
@@ -316,10 +319,10 @@
         }
 
         .contact-form .form-intro {
-            font-size: 13px;
+            font-size: 12px;
             opacity: 0.65;
-            margin-top: -13px;
-            margin-bottom: 3px;
+            margin-top: -10px;
+            margin-bottom: 1px;
         }
 
         .form-group {
@@ -329,8 +332,8 @@
         .form-group input,
         .form-group textarea {
             width: 100%;
-            padding: 15px 17px;
-            border-radius: 10px;
+            padding: 13px 15px;
+            border-radius: 9px;
             border: 1px solid rgba(128, 128, 128, 0.23);
             background: rgba(128, 128, 128, 0.065);
             color: inherit;
@@ -355,14 +358,14 @@
 
         .form-group textarea {
             resize: vertical;
-            min-height: 135px;
+            min-height: 118px;
         }
 
         .submit-btn {
             width: 100%;
-            min-height: 50px;
+            min-height: 47px;
             border: none;
-            border-radius: 10px;
+            border-radius: 9px;
             cursor: pointer;
             font-family: inherit;
             font-size: 13px;
@@ -396,8 +399,8 @@
 
         .contact-bottom-note {
             text-align: center;
-            margin-top: 40px;
-            font-size: 12px;
+            margin-top: 27px;
+            font-size: 11px;
             opacity: 0.6;
         }
 
@@ -406,51 +409,135 @@
             margin-right: 6px;
         }
 
-        /* Responsive */
+        /* =====================================
+           RESPONSIVE DESIGN
+        ===================================== */
 
         @media (max-width: 850px) {
-            .contact-container {
-                grid-template-columns: 1fr;
-                max-width: 650px;
+
+            .contact-minimal-page {
+                padding-top: 96px;
             }
 
-            .contact-header {
-                margin-bottom: 40px;
+            .contact-container {
+                grid-template-columns: minmax(0, 1fr);
+                max-width: 620px;
+                gap: 18px;
+            }
+
+            .contact-info {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+            .contact-info .info-box {
+                min-width: 0;
+            }
+
+            .connect-card {
+                grid-column: 1 / -1;
+            }
+
+            .social-brand-pills {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+
+            .brand-pill {
+                justify-content: center;
+            }
+
+            .brand-pill .arrow {
+                display: none;
             }
         }
 
         @media (max-width: 550px) {
+
             .contact-minimal-page {
-                padding: 85px 5% 65px;
+                padding: 82px 16px 48px;
+            }
+
+            .contact-header {
+                margin-bottom: 25px;
             }
 
             .contact-header h1 {
-                letter-spacing: -1px;
+                font-size: clamp(30px, 9vw, 39px);
+                letter-spacing: -1.2px;
             }
 
-            .contact-form {
-                padding: 23px 19px;
+            .contact-header .subtitle {
+                font-size: 13px;
+            }
+
+            .contact-info {
+                grid-template-columns: 1fr;
+                gap: 10px;
             }
 
             .contact-info .info-box {
-                padding: 17px;
+                padding: 13px 15px;
+            }
+
+            .info-box > i {
+                width: 39px;
+                height: 39px;
+            }
+
+            .connect-card {
+                padding: 16px;
             }
 
             .social-brand-pills {
-                gap: 9px;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
             .brand-pill {
-                padding: 12px 9px;
-                gap: 7px;
+                justify-content: flex-start;
+                padding: 11px;
             }
 
-            .info-details p {
-                font-size: 12px;
+            .brand-pill .arrow {
+                display: inline;
+            }
+
+            .contact-form {
+                padding: 21px 17px;
+                gap: 13px;
+            }
+
+            .contact-form h3 {
+                font-size: 18px;
+            }
+
+            .form-group textarea {
+                min-height: 105px;
+            }
+
+            .contact-bottom-note {
+                margin-top: 22px;
+            }
+        }
+
+        @media (max-width: 360px) {
+
+            .contact-minimal-page {
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+
+            .email-line a {
+                font-size: 11px;
+            }
+
+            .contact-form {
+                padding: 18px 14px;
             }
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             .contact-minimal-page *,
             .contact-minimal-page *::before,
             .contact-minimal-page *::after {
@@ -458,6 +545,7 @@
                 animation: none !important;
             }
         }
+
     </style>
 </head>
 
@@ -507,15 +595,14 @@
         </h1>
 
         <p class="subtitle">
-            Have an interesting project, an opportunity, or just want to say hello?
-            I'd love to hear from you. Let's create something meaningful together.
+            Have a project or opportunity? Let's talk.
         </p>
 
     </div>
 
     <div class="contact-container">
 
-        <!-- LEFT SIDE -->
+        <!-- CONTACT INFORMATION -->
 
         <div class="contact-info">
 
@@ -628,7 +715,7 @@
 
         </div>
 
-        <!-- RIGHT SIDE: CONTACT FORM -->
+        <!-- CONTACT FORM -->
 
         <form id="contactForm"
             class="contact-form glass-card"
@@ -641,7 +728,7 @@
             </h3>
 
             <p class="form-intro">
-                Fill in the details below and I'll get back to you.
+                Send a message. I'll get back to you soon.
             </p>
 
             <div class="form-group">
@@ -704,7 +791,7 @@
 
     <p class="contact-bottom-note">
         <i class="fas fa-heart"></i>
-        Thanks for stopping by. Looking forward to connecting with you!
+        Thanks for visiting!
     </p>
 
 </section>
@@ -763,4 +850,3 @@
 
 </body>
 </html>
-
